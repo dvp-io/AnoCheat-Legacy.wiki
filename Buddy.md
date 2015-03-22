@@ -4,7 +4,7 @@ Le script Buddy.user.js utilise l'API I/O du même nom, il permet de mettre en a
 
 Le nombre d'amis connectés est disponible dans la barre d'état
 
-![](http://media.dvp.io/anocheat/preview/buddy_status_bar.png)
+![](http://media.dvp.io/anocheat/preview/buddy_status.png)
 
 Le script est entièrement configurable via un panneau de configuration **intégré** au chat
 
