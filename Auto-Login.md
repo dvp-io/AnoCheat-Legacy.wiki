@@ -3,5 +3,12 @@ Auto Login
 
 Ce script permet de vous connecter automatiquement au chat une fois le chargement de la page terminée, vous devez avoir enregistré vos paramètres sur le chat pour que le script fonctionne.
 
-### Installation
-Pour télécharger et installer le script référez-vous au fichier [README](https://github.com/Antoine-Pous/AnoCheat#pr%C3%A9-requis) du repo
+Vous pouvez configurer le comportement du chat lors de la connexion via les options de ce dernier
+![](http://media.dvp.io/anocheat/preview/autologin_config.png)
+
+ **Ce script est compatible avec les comptes membre, modérateur et administrateur.**
+
+- [Installer](http://dl.dvp.io/anocheat/Buddy.user.js)
+- [Voir le code](https://github.com/Antoine-Pous/AnoCheat/blob/master/Buddy.user.js)
+
+_Comme tous les scripts configurables, si vous utilisez les cookies, vous pouvez sauvegarder votre configuration sur le Cloud I/O afin de l'exporter facilement vers une autre machine :)_
