@@ -7,10 +7,10 @@ D'autres formats peuvent êtres pris en charge si vous m'en faite la demande.
 | Nom de l'API  | Description                                                  | Auth | Cache |
 | :------------- |:------------------------------------------------------------|:-----:|:----:|
 | Buddy | _Permet de récupérer votre liste d'amis DVP pour l'utiliser dans votre application_ | Chat | 30 min |
-| Cloud | _Permet de sauvegarder des données liées à un utilisateur et de les récupérer par la suite_ | Chat | persistant |
+| Cloud | _Permet de sauvegarder des données liées à un utilisateur et de les récupérer par la suite_ | Chat | - |
 | Feed | _Permet de récupérer les dernières actualité et/ou votre flux d'activité personnel_ | Chat | 5 min |
-| Search |  _Permet d'effectuer des recherches sur différents sites_ | Libre accès | Non |
-| Smileys | _Retourne la liste complète des smileys disponibles sur le FTP des médias_ | Chat | 24h |
+| Search |  _Permet d'effectuer des recherches sur différents sites_ | - | - |
+| Smileys | _Retourne la liste complète des smileys disponibles sur le FTP des médias_ | - | 24h |
 
 ### S'authentifier sur une API
 
