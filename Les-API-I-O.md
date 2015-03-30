@@ -11,6 +11,7 @@ D'autres formats peuvent êtres pris en charge si vous m'en faite la demande.
 | Feed | _Permet de récupérer les dernières actualité et/ou votre flux d'activité personnel_ | Chat | 5 min |
 | Search |  _Permet d'effectuer des recherches sur différents sites_ | - | - |
 | Smileys | _Retourne la liste complète des smileys disponibles sur le FTP des médias_ | - | 24h |
+| Alias | _Permet de stocker des paires clé/valeur liée à un utilisateur_ | Chat | - |
 
 ### S'authentifier sur une API
 
