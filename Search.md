@@ -21,7 +21,7 @@ Pour effectuer une recherche il suffit d'invoquer le moteur souhaité. Il existe
 - !engine mots-clefs *effectue une recherche et l'affiche sur le canal courant*
 - !engine cible mots-clefs *effectue une recherche et affiche le résultat en ciblant un utilisateur*
 - !engine cible1 cible2 mots-clefs *effectue une recherche et affiche le résultat en ciblant deux utilisateurs*
-- !engine Gecko mots-clefs *effectue une recherche et me retourne le résultat en privé*
+- !engine pseudo mots-clefs *effectue une recherche et me retourne le résultat en privé*
 
 Exemples avec le moteur PHP en utilisant le pseudo Gecko:
 - !php is_object *effectue une recherche et l'affiche sur le canal courant*
