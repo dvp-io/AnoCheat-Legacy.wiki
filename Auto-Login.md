@@ -9,7 +9,7 @@ Vous pouvez configurer le comportement du chat lors de la connexion via les opti
 
  **Ce script est compatible avec les comptes membre, modérateur et administrateur.**
 
-- [Installer](http://dl.dvp.io/anocheat/Buddy.user.js)
-- [Voir le code](https://github.com/Antoine-Pous/AnoCheat/blob/master/Buddy.user.js)
+- [Installer](http://dl.dvp.io/anocheat/AutoLogin.user.js)
+- [Voir le code](https://github.com/dvp-io/AnoCheat/blob/master/AutoLogin.user.js)
 
 _Comme tous les scripts configurables, si vous utilisez les cookies, vous pouvez sauvegarder votre configuration sur le Cloud I/O afin de l'exporter facilement vers une autre machine :)_
